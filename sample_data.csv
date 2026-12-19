@@ -1,0 +1,5 @@
+
+company,current_assets,current_liabilities,total_debt,equity,revenue,net_profit,ebit,interest_expense
+Company A,200000,100000,150000,100000,200000,30000,50000,10000
+Company B,120000,150000,300000,100000,250000,10000,25000,15000
+Company C,500000,200000,100000,400000,800000,120000,180000,20000
